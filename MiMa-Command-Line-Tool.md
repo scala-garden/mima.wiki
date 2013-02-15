@@ -9,4 +9,4 @@ $ java -jar <path/to/mima-reporter-assembly.jar> \
   --curr <path/to/next/jar>
 ```
 
-This will print all incompatibilities to directly to the console.
+This will print all incompatibilities directly to the console.
