@@ -41,9 +41,9 @@ You can download the Migration Manage
 packages are available so that you can pick the one that suits your platform.
 Your options are:
 
-* [A GUI tool](MiMa-GUI-Tool)
-* [A command line tool](MiMa-Command-Line-Tool)
-* [A Sbt plugin](Sbt-plugin)
+* [A GUI tool](wiki/MiMa-GUI-Tool)
+* [A command line tool](wiki/MiMa-Command-Line-Tool)
+* [A Sbt plugin](wiki/Sbt-plugin)
 
 This guide assumes that you have Java 1.6 or later installed on you machine and
 ``java`` on your ``PATH``.
