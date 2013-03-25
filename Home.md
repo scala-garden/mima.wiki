@@ -43,7 +43,7 @@ Your options are:
 
 * [A GUI tool](MiMa-GUI-Tool)
 * [A command line tool](MiMa-Command-Line-Tool)
-* [A Sbt plugin](https://github.com/typesafehub/migration-manager#sbt-plugin)
+* [A Sbt plugin](Sbt-plugin)
 
 This guide assumes that you have Java 1.6 or later installed on you machine and
 ``java`` on your ``PATH``.
