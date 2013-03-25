@@ -1,6 +1,3 @@
-SBT Plugin
-----------
-
 ## Usage
 
 The SBT Plugin is released for SBT version 0.12.  To try it, do the following:
@@ -45,7 +42,7 @@ Sometimes you may want to filter out some binary incompatibility. For instance, 
 
 Open your Sbt build file, and
 
-1. follow the instruction in Usage
+1. follow the instruction in [Usage](https://github.com/typesafehub/migration-manager/wiki/Sbt-plugin#usage)
 
 2. list the binary incompatibilities you would like to ignore
 
