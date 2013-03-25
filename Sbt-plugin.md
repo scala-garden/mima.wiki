@@ -1,8 +1,6 @@
-## Usage
-
 The SBT Plugin is released for SBT version 0.12.  To try it, do the following:
 
-1. Add the following to your `project/project/build.scala` file:
+Add the following to your `project/project/build.scala` file:
 
 ```
 resolvers += Resolver.url("sbt-plugin-releases", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-releases/"))(Resolver.ivyStylePatterns)
@@ -10,7 +8,9 @@ resolvers += Resolver.url("sbt-plugin-releases", new URL("http://scalasbt.artifa
 addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.4")
 ```
 
-2. Add the following to your `build.sbt` file:
+## Basic Usage
+
+1. Add the following to your `build.sbt` file:
 
 ```
 import com.typesafe.tools.mima.plugin.MimaPlugin.mimaDefaultSettings
@@ -36,15 +36,13 @@ But replacing the scala-arm example with your own artifact.
 [error] Total time: 15 s, completed May 18, 2012 11:32:29 AM
 ```
 
-## Filtering
+## Advanced Usage (Filtering Binary Incompatibilities)
 
 Sometimes you may want to filter out some binary incompatibility. For instance, because you warn your users to never use a class or method marked with a particular annotation (e.g., @experimental - note, this annotation is **not** part of the Scala standard library), you may want to exclude all classes/methods that use such annotation. In MiMa you can do this by _explicitly list each binary incompatibility_ that you want to ignore (unfortunately, it doesn't yet support wildcard expressions or annotation-based filtering - PR is welcomed! :)). 
 
 Open your Sbt build file, and
 
-1. follow the instruction in [Usage](https://github.com/typesafehub/migration-manager/wiki/Sbt-plugin#usage)
-
-2. list the binary incompatibilities you would like to ignore
+1. list the binary incompatibilities you would like to ignore
 ```
 val ignoredABIProblems = {
   import com.typesafe.tools.mima.core._
@@ -54,12 +52,14 @@ val ignoredABIProblems = {
 }
 ```
 
-3. add the following import:
+2. add the following imports:
 ```
 import com.typesafe.tools.mima.plugin.MimaKeys.binaryIssueFilters
+import com.typesafe.tools.mima.plugin.MimaPlugin.mimaDefaultSettings
+import com.typesafe.tools.mima.plugin.MimaKeys.previousArtifact
 ```
 
-4. Create a new ``mimaSettings``
+3. Create a new ``mimaSettings``
 ```
 lazy val mimaSettings = mimaDefaultSettings ++ Seq(
   previousArtifact := Some(/*Enter here your previous artifact, e.g., "com.jsuereth" % "scala-arm_2.9.1" % "1.2"*/),
@@ -67,4 +67,4 @@ lazy val mimaSettings = mimaDefaultSettings ++ Seq(
 )
 ```
 
-5. edit the project's settings and include the above defined ``mimaSettings``.
+4. edit the project's settings and include the above defined ``mimaSettings``.
