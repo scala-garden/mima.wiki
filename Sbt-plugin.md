@@ -45,7 +45,6 @@ Open your Sbt build file, and
 1. follow the instruction in [Usage](https://github.com/typesafehub/migration-manager/wiki/Sbt-plugin#usage)
 
 2. list the binary incompatibilities you would like to ignore
-
 ```
 val ignoredABIProblems = {
   import com.typesafe.tools.mima.core._
@@ -56,13 +55,11 @@ val ignoredABIProblems = {
 ```
 
 3. add the following import:
-
 ```
 import com.typesafe.tools.mima.plugin.MimaKeys.binaryIssueFilters
 ```
 
-4. 
-
+4. Create a new ``mimaSettings``
 ```
 lazy val mimaSettings = mimaDefaultSettings ++ Seq(
   previousArtifact := Some(/*Enter here your previous artifact, e.g., "com.jsuereth" % "scala-arm_2.9.1" % "1.2"*/),
