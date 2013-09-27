@@ -73,6 +73,8 @@ Then, within the same sbt session, type:
 
 7. Now bump the version number to ``<new-version>-SNAPSHOT`` (``<new-version>`` is usually computed as ``<old-version> + 1``). Commit and push.
 
-8. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the links in the [Typesafe MiMa page](http://typesafe.com/platform/tools/scala/mima).
+8. Update the MiMa download links Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
 
-9. You are done!
+9. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the links in the [Typesafe MiMa page](http://typesafe.com/platform/tools/scala/mima).
+
+10. You are done!
