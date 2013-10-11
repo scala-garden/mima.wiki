@@ -1,11 +1,11 @@
-The SBT Plugin is released for SBT version 0.12.  To try it, do the following:
+The SBT Plugin is released for SBT version 0.13.  To try it, do the following:
 
 Add the following to your `project/project/build.scala` file:
 
 ```
 resolvers += Resolver.url("sbt-plugin-releases", new URL("http://scalasbt.artifactoryonline.com/scalasbt/sbt-plugin-releases/"))(Resolver.ivyStylePatterns)
 
-addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.4")
+addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.6")
 ```
 
 ## Basic Usage
