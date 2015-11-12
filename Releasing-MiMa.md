@@ -31,11 +31,9 @@ Now, you are all ready and set to cut a MiMa release!
 
 ### Cutting a release
 
-1. Remove the trailing SNAPSHOT from the version [here](https://github.com/typesafehub/migration-manager/blob/master/project/Build.scala#L22).
+1. Commit, push, create a tag and push it. The name of the tag should follow the format of previous tags. Verify that `show version` in sbt picks up the version number from the tag.
 
-2. Commit, push, create a tag and push it as well. The name of the tag should be identical to the version number you have set in step 1.
-
-3. Now enter sbt command-line, and type ``publish-signed``
+2. Now enter sbt command-line, and type ``publish-signed``
 
   ```bash
     $ sbt
@@ -46,11 +44,11 @@ Now, you are all ready and set to cut a MiMa release!
     $ [success] Total time: 113 s, completed Sep 24, 2013 11:19:48 AM
   ```
 
-4. Login on Sonatype and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
+3. Login on Sonatype and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
 
-5. Check that the MiMa Sbt plug-in is correctly deployed on repo.scala-sbt. You should find the plug-in under http://repo.scala-sbt.org/scalasbt/sbt-plugin-releases/com.typesafe/sbt-mima-plugin/scala_2.10/sbt_0.13/${mima-released-version}/ (change ``${mima-released-version}`` with the version set on step 1).
+4. Check that the MiMa Sbt plug-in is correctly deployed on repo.scala-sbt. You should find the plug-in under http://repo.scala-sbt.org/scalasbt/sbt-plugin-releases/com.typesafe/sbt-mima-plugin/scala_2.10/sbt_0.13/${mima-released-version}/ (change ``${mima-released-version}`` with the version set on step 1).
 
-6. Upload MiMa GUI and CLI on Amazon s3. First, you need to update the value of ``credentials`` to point to the file containing your credentials for pushing on the Typesafe S3 Amazon instance (read [here](https://github.com/sbt/sbt-s3) for more information about the format of the ``.s3credentials`` file).
+5. Upload MiMa GUI and CLI on Amazon s3. First, you need to update the value of ``credentials`` to point to the file containing your credentials for pushing on the Typesafe S3 Amazon instance (read [here](https://github.com/sbt/sbt-s3) for more information about the format of the ``.s3credentials`` file).
 
   ```bash
     $ > set credentials += Credentials(Path.userHome / ".s3credentials")
@@ -71,10 +69,8 @@ Then, within the same sbt session, type:
     http://downloads.typesafe.com/migration-manager/${mima-released-version}/migration-manager-ui-${mima-released-version}.jar
     http://downloads.typesafe.com/migration-manager/${mima-released-version}/migration-manager-cli-${mima-released-version}.jar
 
-7. Now bump the version number to ``<new-version>-SNAPSHOT`` (``<new-version>`` is usually computed as ``<old-version> + 1``). Commit and push.
+6. Update the MiMa download links Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
 
-8. Update the MiMa download links Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
+7. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the links in the [Typesafe MiMa page](http://typesafe.com/platform/tools/scala/mima).
 
-9. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the links in the [Typesafe MiMa page](http://typesafe.com/platform/tools/scala/mima).
-
-10. You are done!
+8. You are done!
