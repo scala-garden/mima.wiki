@@ -32,11 +32,11 @@ Now, you are all ready and set to cut a MiMa release!
 
 1. Commit, push, create a tag and push it. The name of the tag should follow the format of previous tags. Verify that `show version` in sbt picks up the version number from the tag.
 
-2. Now enter sbt command-line, and type ``publish-signed``
+2. Now enter sbt command-line, and type ``publishSigned``
 
   ```bash
     $ sbt
-    $ > publish-signed
+    $ > publishSigned
     $ [info] ... (and after a while, you should start seeing thing like the one below)
     $ [info] published mima-reporter_2.10 to https://oss.sonatype.org/service/local/staging/deploy/maven2/com/typesafe/mima-reporter_2.10/0.1.6/mima-reporter_2.10-0.1.6.jar
     $ [info] ...
