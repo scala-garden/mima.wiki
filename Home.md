@@ -36,7 +36,7 @@ all potential binary incompatibilties.
 Downloading
 ===========
 
-You can download the Migration Manage
+You can download the Migration Manager
 [here](http://typesafe.com/technology/migration-manager).  Three different
 packages are available so that you can pick the one that suits your platform.
 Your options are:
@@ -57,7 +57,7 @@ $ export JAVA_HOME=..root of java distribution..
 $ export PATH=$PATH:$JAVA_HOME/bin
 ```
 
-You can test your installation by invoking java.
+You can test your installation by invoking Java.
 
 ```bash
 $ java -version
