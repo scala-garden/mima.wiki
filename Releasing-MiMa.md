@@ -12,13 +12,12 @@ Then, make sure that you have:
 
     credentials += Credentials("Artifactory Realm", "repo.scala-sbt.org", <username>, <password>)
 ```
-* a ``pgp.sbt`` file under ``~/.sbt/plugins`` with the following content:
+* a ``pgp.sbt`` file under ``~/.sbt/0.13/plugins`` with the following content:
 
-```bash
-    resolvers += Resolver.url("sbt-plugin-releases", new URL("http://repo.scala-sbt.org/scalasbt/sbt-plugin-releases/"))(Resolver.ivyStylePatterns)
-
-    addSbtPlugin("com.typesafe.sbt" % "sbt-pgp" % "0.8.1")
+```scala
+addSbtPlugin("com.typesafe.sbt" % "sbt-pgp" % "0.8.3")
 ```
+
 ### Preparation
 
 Before starting, make sure that:
