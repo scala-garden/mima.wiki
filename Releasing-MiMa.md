@@ -68,7 +68,7 @@ Then, within the same sbt session, type:
   * http://downloads.typesafe.com/migration-manager/${mima-released-version}/migration-manager-ui-${mima-released-version}.jar
   *  http://downloads.typesafe.com/migration-manager/${mima-released-version}/migration-manager-cli-${mima-released-version}.jar
 
-6. Update the MiMa download links Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
+6. Update the MiMa download links on the Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
 
 7. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the version number in this wiki.
 
