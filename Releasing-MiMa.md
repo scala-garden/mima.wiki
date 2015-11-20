@@ -70,6 +70,6 @@ Then, within the same sbt session, type:
 
 6. Update the MiMa download links Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
 
-7. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the links in the [Typesafe MiMa page](http://typesafe.com/platform/tools/scala/mima) and the version number in this wiki.
+7. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the version number in this wiki.
 
 8. You are done!
