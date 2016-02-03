@@ -22,7 +22,7 @@ previousArtifact := Some("com.jsuereth" % "scala-arm_2.9.1" % "1.2")
 
 But replacing the scala-arm example with your own artifact.
 
-3. Run `mima-report-binary-issues`.  You should see something like the following:
+3. Run `mimaReportBinaryIssues`.  You should see something like the following:
 
 ```
 [info] Found 4 potential binary incompatibilities
