@@ -37,11 +37,10 @@ Downloading
 ===========
 
 You can download the Migration Manager
-[here](http://typesafe.com/technology/migration-manager).  Three different
+[here](http://typesafe.com/technology/migration-manager). Two different
 packages are available so that you can pick the one that suits your platform.
 Your options are:
 
-* [A GUI tool](wiki/MiMa-GUI-Tool)
 * [A command line tool](wiki/MiMa-Command-Line-Tool)
 * [A Sbt plugin](wiki/Sbt-plugin)
 
