@@ -11,12 +11,7 @@ addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.8")
 1. Add the following to your `build.sbt` file:
 
 ```
-import com.typesafe.tools.mima.plugin.MimaPlugin.mimaDefaultSettings
-import com.typesafe.tools.mima.plugin.MimaKeys.previousArtifact
-      
-mimaDefaultSettings
-      
-previousArtifact := Some("com.jsuereth" % "scala-arm_2.9.1" % "1.2")
+mimaPreviousArtifacts := Set("com.jsuereth" % "scala-arm_2.9.1" % "1.2")
 ```
 
 
