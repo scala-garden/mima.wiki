@@ -6,11 +6,11 @@ Then, make sure that you have:
 
 * push rights to this project,
 
-* credentials to deploy artifacts on both ``oss.sonatype.org`` and ``repo.scala-sbt.org``. This usually means that in your local ``~/.sbt`` folder you have a ``.sbt`` file (e.g., ``user.sbt``, ``credentials.sbt``) that contains something like the following:
+* credentials to deploy artifacts on both ``oss.sonatype.org`` and ``bintray.com/typesafe/sbt-plugins``. This usually means that in your local ``~/.sbt`` folder you have a ``.sbt`` file (e.g., ``user.sbt``, ``credentials.sbt``) that contains something like the following:
 ```bash
     credentials += Credentials("Sonatype Nexus Repository Manager", "oss.sonatype.org", <username>, <password>)
 
-    credentials += Credentials("Artifactory Realm", "repo.scala-sbt.org", <username>, <password>)
+    credentials += Credentials("Bintray API Realm", "api.bintray.com", <username>, <password>)
 ```
 * a ``pgp.sbt`` file under ``~/.sbt/0.13/plugins`` with the following content:
 
@@ -45,7 +45,7 @@ Now, you are all ready and set to cut a MiMa release!
 
 3. Login on Sonatype and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
 
-4. Check that the MiMa Sbt plug-in is correctly deployed on repo.scala-sbt. You should find the plug-in under http://repo.scala-sbt.org/scalasbt/sbt-plugin-releases/com.typesafe/sbt-mima-plugin/scala_2.10/sbt_0.13/${mima-released-version}/ (change ``${mima-released-version}`` with the version set on step 1).
+4. Login to [Bintray](https://bintray.com/typesafe/sbt-plugins/sbt-mima-plugin/view) and publish SBT plugin artifacts.
 
 5. Upload MiMa GUI and CLI on Amazon s3. First, you need to update the value of ``credentials`` to point to the file containing your credentials for pushing on the Typesafe S3 Amazon instance (read [here](https://github.com/sbt/sbt-s3) for more information about the format of the ``.s3credentials`` file).
 
