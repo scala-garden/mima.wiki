@@ -47,7 +47,7 @@ Now, you are all ready and set to cut a MiMa release!
 
 4. Login to [Bintray](https://bintray.com/typesafe/sbt-plugins/sbt-mima-plugin/view) and publish SBT plugin artifacts.
 
-5. Upload MiMa GUI and CLI on Amazon s3. First, you need to update the value of ``credentials`` to point to the file containing your credentials for pushing on the Typesafe S3 Amazon instance (read [here](https://github.com/sbt/sbt-s3) for more information about the format of the ``.s3credentials`` file).
+5. Upload MiMa CLI on Amazon s3. First, you need to update the value of ``credentials`` to point to the file containing your credentials for pushing on the Typesafe S3 Amazon instance (read [here](https://github.com/sbt/sbt-s3) for more information about the format of the ``.s3credentials`` file).
 
   ```bash
     $ > set credentials += Credentials(Path.userHome / ".s3credentials")
@@ -63,9 +63,8 @@ Then, within the same sbt session, type:
     $ s3-upload
   ```
 
-  If all goes well, you should see the following two JAR files:
+  If all goes well, you should see the following JAR file:
 
-  * http://downloads.typesafe.com/migration-manager/${mima-released-version}/migration-manager-ui-${mima-released-version}.jar
   *  http://downloads.typesafe.com/migration-manager/${mima-released-version}/migration-manager-cli-${mima-released-version}.jar
 
 6. Update the MiMa download links on the Typesafe website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
