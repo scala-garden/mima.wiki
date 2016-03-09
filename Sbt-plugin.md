@@ -3,7 +3,7 @@ The SBT Plugin is released for SBT version 0.13.  To try it, do the following:
 Add the following to your `project/plugins.sbt` (or `project/project/plugins.scala`) file:
 
 ```
-addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.8")
+addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.9")
 ```
 
 ## Basic Usage
