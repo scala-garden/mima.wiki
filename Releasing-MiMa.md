@@ -60,7 +60,7 @@ Now, you are all ready and set to cut a MiMa release!
 Then, within the same sbt session, type:
 
   ```bash
-    $ s3-upload
+    $ s3Upload
   ```
 
   If all goes well, you should see the following JAR file:
