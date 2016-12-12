@@ -30,7 +30,7 @@ Java language binary compatibility does not imply source compatibility as well.
 MiMa focuses on binary compatibility and currently provides no insight into
 source compatibility.
 
-The current version of MiMa provides an aggresive reporting module for finding
+The current version of MiMa provides an aggressive reporting module for finding
 all potential binary incompatibilties.
 
 Downloading
