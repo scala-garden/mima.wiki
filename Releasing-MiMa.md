@@ -67,8 +67,6 @@ Then, within the same sbt session, type:
 
   *  http://downloads.lightbend.com/migration-manager/${mima-released-version}/migration-manager-cli-${mima-released-version}.jar
 
-6. Update the MiMa download links on the Lightbend website. [This](https://github.com/typesafehub/Typesafe.com/blob/master/app/views/platform/mima.scala.html) is the file you want to update (mind, you need to be part of the `typesafehub` organization to see the file).
+6. Announce the release on [scala-announce](https://groups.google.com/forum/#!forum/scala-announce) and update the version number in this wiki.
 
-7. Announce the release in [the mailing list](https://groups.google.com/forum/#!forum/migration-manager-user) and update the version number in this wiki.
-
-8. You are done!
+7. You are done!
