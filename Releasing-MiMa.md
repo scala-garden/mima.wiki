@@ -47,26 +47,6 @@ Now, you are all ready and set to cut a MiMa release!
 
 4. Login to [Bintray](https://bintray.com/typesafe/sbt-plugins/sbt-mima-plugin/view) and publish SBT plugin artifacts.
 
-5. Upload MiMa CLI on Amazon s3. First, you need to update the value of ``credentials`` to point to the file containing your credentials for pushing on the Lightbend S3 Amazon instance (read [here](https://github.com/sbt/sbt-s3) for more information about the format of the ``.s3credentials`` file).
+5. Announce the release on [scala-announce](https://groups.google.com/forum/#!forum/scala-announce) and update the version number in this wiki.
 
-  ```bash
-    $ > set credentials += Credentials(Path.userHome / ".s3credentials")
-    $ [info] Defining root/*:credentials
-    $ [info] The new value will be used by root/*:ivySbt, root/*:s3Delete and 2 others.
-    $ [info] 	Run `last` for details.
-    $ [info] Reapplying settings...
-    $ [info] Set current project to root (in build file:/Users/mirco/Projects/typesafe/migration-manager/)
-  ```
-Then, within the same sbt session, type:
-
-  ```bash
-    $ s3Upload
-  ```
-
-  If all goes well, you should see the following JAR file:
-
-  *  http://downloads.lightbend.com/migration-manager/${mima-released-version}/migration-manager-cli-${mima-released-version}.jar
-
-6. Announce the release on [scala-announce](https://groups.google.com/forum/#!forum/scala-announce) and update the version number in this wiki.
-
-7. You are done!
+6. You are done!
