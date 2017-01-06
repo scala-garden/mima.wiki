@@ -42,7 +42,7 @@ packages are available so that you can pick the one that suits your platform.
 Your options are:
 
 * [A command line tool](wiki/MiMa-Command-Line-Tool)
-* [A Sbt plugin](wiki/Sbt-plugin)
+* [A sbt plugin](wiki/sbt-plugin)
 
 This guide assumes that you have Java 1.6 or later installed on you machine and
 ``java`` on your ``PATH``.
