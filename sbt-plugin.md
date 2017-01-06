@@ -1,4 +1,4 @@
-The SBT Plugin is released for SBT version 0.13.  To try it, do the following:
+The sbt plugin is released for sbt version 0.13.  To try it, do the following:
 
 Add the following to your `project/plugins.sbt` file:
 
@@ -45,7 +45,7 @@ Open your `build.sbt` file, and
   }
   ```
 
-2. Configure MiMa SBT plugin to include defined binary incompatibility ignores
+2. Configure MiMa to include the defined binary incompatibility ignores
 
   ```
   mimaPreviousArtifacts := Set("com.jsuereth" % "scala-arm_2.9.1" % "1.2") // replace with your old artifact id
