@@ -45,7 +45,7 @@ Now, you are all ready and set to cut a MiMa release!
 
 3. Login on Sonatype and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
 
-4. Login to [Bintray](https://bintray.com/typesafe/sbt-plugins/sbt-mima-plugin/view) and publish SBT plugin artifacts.
+4. Login to [Bintray](https://bintray.com/typesafe/sbt-plugins/sbt-mima-plugin/view) and publish sbt plugin artifacts.
 
 5. Announce the release on [scala-announce](https://groups.google.com/forum/#!forum/scala-announce) and update the version number in this wiki.
 
