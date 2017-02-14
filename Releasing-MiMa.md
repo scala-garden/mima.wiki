@@ -30,7 +30,7 @@ Now, you are all ready and set to cut a MiMa release!
 
 ### Cutting a release
 
-1. Commit, push, create a tag and push it. The name of the tag should follow the format of previous tags. Verify that `show version` in sbt picks up the version number from the tag.
+1. Create a tag and push it. The name of the tag should follow the format of previous tags. Verify that `show version` in sbt picks up the version number from the tag.
 
 2. Now enter sbt command-line, and type ``publishSigned``
 
