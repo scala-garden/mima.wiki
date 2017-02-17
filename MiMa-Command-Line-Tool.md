@@ -1,3 +1,5 @@
+__Note__: The status of the CLI interface is unclear; see https://github.com/typesafehub/migration-manager/issues/166 . We recommend using MiMa through the sbt plugin.
+
 Using MiMa from the Command Line
 ================================
 
