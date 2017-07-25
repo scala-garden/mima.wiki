@@ -12,11 +12,8 @@ Then, make sure that you have:
 
     credentials += Credentials("Bintray API Realm", "api.bintray.com", <username>, <password>)
 ```
-* a ``pgp.sbt`` file under ``~/.sbt/0.13/plugins`` with the following content:
 
-```scala
-addSbtPlugin("com.typesafe.sbt" % "sbt-pgp" % "0.8.3")
-```
+(Make sure you're not using an ancient version of sbt-pgp in `~/.sbt/0.13/plugins`.)
 
 ### Preparation
 
