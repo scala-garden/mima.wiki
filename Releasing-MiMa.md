@@ -36,17 +36,17 @@ Now, you are all ready and set to cut a MiMa release!
 
   ```bash
     $ sbt
-    $ > publishSigned
+    $ > ^publishSigned
     $ [info] ... (and after a while, you should start seeing thing like the one below)
     $ [info] published mima-reporter_2.10 to https://oss.sonatype.org/service/local/staging/deploy/maven2/com/typesafe/mima-reporter_2.10/0.1.6/mima-reporter_2.10-0.1.6.jar
     $ [info] ...
     $ [success] Total time: 113 s, completed Sep 24, 2013 11:19:48 AM
   ```
 
-3. Login on Sonatype and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
+3. Login on [Sonatype](https://oss.sonatype.org/) and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
 
 4. Login to [Bintray](https://bintray.com/typesafe/sbt-plugins/sbt-mima-plugin/view) and publish sbt plugin artifacts.
 
-5. Announce the release on [scala-announce](https://groups.google.com/forum/#!forum/scala-announce) and update the version number in this wiki.
+5. Announce the release in the [Announce category of Scala Users](https://users.scala-lang.org/c/announce) and update the version number in this wiki.
 
 6. You are done!
