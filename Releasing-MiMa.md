@@ -29,16 +29,16 @@ Now, you are all ready and set to cut a MiMa release!
 
 1. Create a tag and push it. The name of the tag should follow the format of previous tags. Verify that `show version` in sbt picks up the version number from the tag.
 
-2. Now enter sbt command-line, and type ``publishSigned``
+2. Now enter sbt command-line, and type `^publishSigned`
 
-  ```bash
-    $ sbt
-    $ > ^publishSigned
-    $ [info] ... (and after a while, you should start seeing thing like the one below)
-    $ [info] published mima-reporter_2.10 to https://oss.sonatype.org/service/local/staging/deploy/maven2/com/typesafe/mima-reporter_2.10/0.1.6/mima-reporter_2.10-0.1.6.jar
-    $ [info] ...
-    $ [success] Total time: 113 s, completed Sep 24, 2013 11:19:48 AM
-  ```
+```bash
+$ sbt
+> ^publishSigned
+[info] ... (and after a while, you should start seeing thing like the one below)
+[info] published mima-reporter_2.10 to https://oss.sonatype.org/service/local/staging/deploy/maven2/com/typesafe/mima-reporter_2.10/0.1.6/mima-reporter_2.10-0.1.6.jar
+[info] ...
+[success] Total time: 113 s, completed Sep 24, 2013 11:19:48 AM
+```
 
 3. Login on [Sonatype](https://oss.sonatype.org/) and follow [this guide](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide#SonatypeOSSMavenRepositoryUsageGuide-8a.ReleaseIt) to release the staged MiMa artifacts.
 
