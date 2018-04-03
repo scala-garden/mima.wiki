@@ -3,7 +3,7 @@ The sbt plugin is released for sbt version 0.13.  To try it, do the following:
 Add the following to your `project/plugins.sbt` file:
 
 ```
-addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.1.18")
+addSbtPlugin("com.typesafe" % "sbt-mima-plugin" % "0.2.0")
 ```
 
 ## Basic Usage
