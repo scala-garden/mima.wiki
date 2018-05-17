@@ -1,4 +1,4 @@
-### This page out of date
+### This page is out of date
 
 see https://github.com/lightbend/migration-manager/issues/165 for a more complete set of steps, though by now they might not be completely up-to-date either?
 
