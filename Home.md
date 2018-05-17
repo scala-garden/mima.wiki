@@ -33,16 +33,10 @@ source compatibility.
 The current version of MiMa provides an aggressive reporting module for finding
 all potential binary incompatibilties.
 
-Downloading
-===========
+Usage
+=====
 
-You can download the Migration Manager
-[here](http://typesafe.com/technology/migration-manager). Two different
-packages are available so that you can pick the one that suits your platform.
-Your options are:
-
-* [A command line tool](wiki/MiMa-Command-Line-Tool)
-* [A sbt plugin](wiki/sbt-plugin)
+Use the [sbt plugin](wiki/sbt-plugin).
 
 This guide assumes that you have Java 1.6 or later installed on you machine and
 ``java`` on your ``PATH``.
